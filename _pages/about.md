@@ -21,9 +21,9 @@ redirect_from:
 
 # 💼 个人简介
 
-李家辉，博士，现任**吉林大学计算机科学与技术学院助理研究员**。在吉林大学计算机科学与技术学院获工学博士、硕士学位，导师分别为孙庚教授和康辉教授。2022年10月，受国家留学基金委资助赴新加坡科技设计大学（Singapore University of Technology and Design）联合培养，合作导师为 Lingjie Duan 教授。曾获 ACM中国优秀博士学位论文奖（长春分会）、中国商业联合会科学技术奖二等奖、宝钢优秀学生奖（研究生）、吉林大学力旺精英研究生奖、吉林大学十佳研究生、INFOCOM 2021 Student Conference Award，以及吉林省优秀博士、硕士学位论文等荣誉。
+李家辉，博士，现任吉林大学计算机科学与技术学院助理研究员。曾获 ACM中国优秀博士学位论文奖（长春分会）、中国商业联合会科学技术奖二等奖、宝钢优秀学生奖（研究生）、吉林大学力旺精英研究生奖、吉林大学十佳研究生、INFOCOM 2021 Student Conference Award，以及吉林省优秀博士、硕士学位论文等荣誉。
 
-近5年，以第一作者或通信作者身份发表学术论文 **60余篇**，其中发表于中国计算机学会（CCF）推荐A类、B类期刊和会议及中科院一区期刊的论文 **40余篇**。代表性发表平台包括 IEEE/ACM ToN、IEEE JSAC、IEEE TMC、IEEE TWC、IEEE TCOM、IEEE INFOCOM 和 CHI。共有 **8篇论文**入选 ESI 高被引论文或热点论文，获授权发明专利 **10余项**。主持国家自然科学基金青年科学基金项目（C类）、国家资助博士后研究人员计划项目、中国博士后科学基金面上项目和吉林省教育厅科学研究项目等。
+近5年，以第一作者或通信作者身份发表学术论文**60余篇**，其中发表于中国计算机学会（CCF）推荐A类、B类期刊和会议及中科院一区期刊的论文**40余篇**，包括 IEEE/ACM ToN、IEEE JSAC、IEEE TMC、IEEE TWC、IEEE TCOM、IEEE INFOCOM 和 CHI等。**8篇论文**入选 ESI 高被引论文或热点论文，获授权发明专利**10余项**。主持国家自然科学基金青年科学基金项目（C类）、国家资助博士后研究人员计划项目、中国博士后科学基金面上项目和吉林省教育厅科学研究项目等。
 
 **研究方向**　空天地协作通信、异构智能体优化。
 
@@ -41,16 +41,16 @@ redirect_from:
 
 # 🔬 科研项目
 
-1. **国家自然科学基金青年科学基金项目（C类）**，面向卫星网络的低空协作上行通信优化方法研究，62602226，2027/01-2029/12，30万元。
-2. **国家资助博士后研究人员计划（C档）**，基于分布式异构终端波束成形的地星上行通信优化方法研究，GZC20240592，2024/07-2026/07，24万元。
-3. **中国博士后科学基金面上项目**，低空终端上行协作波束成形通信的生成式优化方法研究，2025/01-2026/12，8万元。
-4. **吉林省教育厅科学研究项目（一般项目）**，基于无人机协作波束成形的空天上行通信优化方法研究，2025/01-2026/12，2.5万元。
+1. 国家自然科学基金青年科学基金项目（C类），面向卫星网络的低空协作上行通信优化方法研究，62602226，2027/01-2029/12，30万元。
+2. 国家资助博士后研究人员计划（C档），基于分布式异构终端波束成形的地星上行通信优化方法研究，GZC20240592，2024/07-2026/07，24万元。
+3. 中国博士后科学基金面上项目，低空终端上行协作波束成形通信的生成式优化方法研究，2025/01-2026/12，8万元。
+4. 吉林省教育厅科学研究项目（一般项目），基于无人机协作波束成形的空天上行通信优化方法研究，2025/01-2026/12，2.5万元。
 
 <span class='anchor' id='-xscg'></span>
 
 # 📝 代表性学术成果
 
-- **<u>Jiahui Li</u>**, Geng Sun\*, Zemin Sun, Jiacheng Wang, Yinqiu Liu, Ruichen Zhang, Dusit Niyato, Shiwen Mao. LLM-guided DRL for Multi-tier LEO Satellite Networks with Hybrid FSO/RF Links, *IEEE Journal on Selected Areas in Communications*, vol. 44, pp. 2393-2410, 2026. **(<font color="#C00000">ESI高被引论文</font>)** [[arXiv]](https://arxiv.org/abs/2505.11978)
+- **<u>Jiahui Li</u>**, Geng Sun\*, Zemin Sun, Jiacheng Wang, Yinqiu Liu, Ruichen Zhang, Dusit Niyato, Shiwen Mao. LLM-guided DRL for Multi-tier LEO Satellite Networks with Hybrid FSO/RF Links, *IEEE Journal on Selected Areas in Communications*, vol. 44, pp. 2393-2410, 2026. **(<font color="#C00000">ESI高被引论文</font>)** [[IEEE Xplore]]([https://arxiv.org/abs/2505.11978](https://ieeexplore.ieee.org/document/11296847))
 
 - **<u>Jiahui Li</u>**, Geng Sun\*, Lingjie Duan, Qingqing Wu. Multi-Objective Optimization for UAV Swarm-Assisted IoT with Virtual Antenna Arrays, *IEEE Transactions on Mobile Computing*, vol. 23, no. 5, pp. 4890-4907, 2024. **(<font color="#C00000">ESI高被引论文</font>)** [[IEEE Xplore]](https://ieeexplore.ieee.org/document/10195219)
 
@@ -85,10 +85,10 @@ redirect_from:
 
 # 🏅 代表性荣誉奖项
 
-1. **中国商业联合会科学技术奖二等奖**（2023年），分布式协作波束成形动态多目标优化方法及应用（9/12）
-2. **吉林省第三届博士后创新创业大赛优秀奖**，低空智能网联无人机通感算一体化组网关键技术（1/5）
-3. **INFOCOM 2021 Student Conference Award**（全球70人）
-4. **ACM中国优秀博士学位论文奖**（2024年，长春分会）
+1. 吉林省第三届博士后创新创业大赛优秀奖，低空智能网联无人机通感算一体化组网关键技术（1/5）
+2. 中国商业联合会科学技术奖二等奖（2023年），分布式协作波束成形动态多目标优化方法及应用（9/12）
+3. INFOCOM 2021 Student Conference Award（全球70人）
+4. ACM中国优秀博士学位论文奖（2024年，长春分会）
 5. 第九届吉林大学力旺精英研究生奖
 6. 2024年吉林大学十佳研究生（研究生最高荣誉，全校10人）
 7. 2023年度宝钢优秀学生奖（研究生，全校3人）
