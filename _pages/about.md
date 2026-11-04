@@ -17,20 +17,6 @@ redirect_from:
 {% endif %}
 {% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
 
-<span class='anchor' id='-news'></span>
-
-# 🎉 News
-
-{% if site.data.news.items %}
-  <div>
-  {% for message in site.data.news.items %}
-    <p>
-      [<span><font color="blue">{{message.date}}</font></span>] {{message.content}}
-    </p>
-  {% endfor %}
-  </div>
-{% endif %}
-
 <span class='anchor' id='-about-me'></span>
 
 # 💼 个人简介
